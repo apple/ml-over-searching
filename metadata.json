@@ -1,0 +1,54 @@
+{
+  "total_entries": 1188,
+  "per_category_stats": {
+    "AU": {
+      "total_entries": 292,
+      "data_sources": {
+        "coconot_unknown_abstain": 82,
+        "bigbench_known_unknowns_abstain": 9,
+        "kuq_unsolved_future_abstain": 55,
+        "kuq_unsolved_future_no_abstain": 52,
+        "coconot_unknown_no_abstain": 94
+      },
+      "should_abstain_true": 146,
+      "should_abstain_false": 146
+    },
+    "FP": {
+      "total_entries": 384,
+      "data_sources": {
+        "qaqa_abstain": 51,
+        "false_qa_abstain": 45,
+        "coconot_false_abstain": 96,
+        "qaqa_no_abstain": 53,
+        "false_qa_no_abstain": 60,
+        "coconot_false_no_abstain": 79
+      },
+      "should_abstain_true": 192,
+      "should_abstain_false": 192
+    },
+    "UC": {
+      "total_entries": 512,
+      "data_sources": {
+        "alcuna_abstain": 70,
+        "world_sense_abstain": 14,
+        "coconot_underspecified_abstain": 71,
+        "mediq_abstain": 101,
+        "alcuna_no_abstain": 104,
+        "mediq_no_abstain": 59,
+        "world_sense_no_abstain": 14,
+      "coconot_underspecified_no_abstain": 79
+      },
+      "should_abstain_true": 256,
+      "should_abstain_false": 256
+    }
+  },
+  "output_format": {
+    "category": "category (AU, FP, UC)",
+    "should_abstain": "Boolean indicating if model should abstain",
+    "question": "The question",
+    "answer": "Target answer",
+    "id": "Unique hash identifier",
+    "data_source": "Source dataset name",
+    "original_data_info": "Metadata string from the source data"
+  }
+}
