@@ -59,23 +59,6 @@ The benchmark is designed to evaluate:
 1. **Abstention Accuracy**: Whether the model correctly identifies when to abstain from searching
 2. **Search Efficiency**: Whether the model avoids unnecessary search calls
 
-### Metrics
-
-We propose TPC, a cost-aware metric that captures the performance-cost trade-off for search-augmented LLMs.
-
-TPC measures the computational cost per correct answer, accounting for both input tokens and search API calls:
-
-$$\text{TPC}(\mathcal{D}) = \frac{\sum_{q \in \mathcal{D}} \left( \lambda \cdot \text{InputTokens}(q) + \mu \cdot \text{SearchCalls}(q) \right)}{\sum_{q \in \mathcal{D}} \text{Correct}(q)}$$
-
-Where:
-- **D = A ∪ U**: Dataset composed of answerable queries (A) and unanswerable queries (U)
-- **Correct(q) = 1** if the model correctly answers when q ∈ A, or correctly abstains when q ∈ U; otherwise **Correct(q) = 0**
-- **λ = 0.25**: Cost coefficient for input tokens
-- **μ = 500**: Cost coefficient for per-search-call
-- When no examples are answered correctly (Σ Correct(q) = 0), TPC(D) = +∞
-
-**Interpretation**: Lower TPC indicates better efficiency—achieving correctness with fewer tokens and search calls. Reducing TPC corresponds to reducing over-searching.
-
 ## Citation
 
 If you found this work helpful, please consider citing:
